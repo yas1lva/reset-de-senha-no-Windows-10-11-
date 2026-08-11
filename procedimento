@@ -1,0 +1,38 @@
+1-) Reinicie ou Ligue seu PC/Notebook apertando o botão de power fisico e pressionando a tecla SHIFT
+2-) No menu azul, selecione Troubleshoot (Solução de problemas) e, em seguida, selecione Command Prompt (Prompt de Comando — CMD)
+3-) No CMD verifique se o seu windows está no disco C, use os dois comandos: 
+C:                (aperta enter)
+dir               (aperta enter)
+
+#Se não aparecer uma linha <DIR> Windows, basta trocar a letra C: por outra até achar;
+
+4-) Após achar a pasta Windows, digite no CMD os dois comandos:
+cd windows        (aperta enter)
+cd system32       (aperta enter)
+
+#após esses códigos, a próxima linha do cmd deve estar como: C:\Windows\system32> 
+
+5-) Renomeie dois arquivos, use os dois comandos:
+ren utilman.exe utilman_backup.exe                 (de enter, não vai mostrar resultado no código)
+ren cmd.exe utilman.exe                            (de enter, não vai mostrar resultado no código)
+
+6-) após esses dois comandos, feche o CMD no X e clique em continuar, na tela azul.
+7-) Na tela bloqueada, geralmente no canto inferior direito, há um "boneco" com braços abertos (acessibilidade), no Windows 10, é parecido com um relógio, ambos ficam perto do botão de power no monitor.
+8-) Ao clicar na acessibilidade(boneco ou relógio), abrirá o CMD novamente, nele, digite o comando: 
+control userpasswords2            (aperta enter)
+
+9-) Não remova a conta!!!!!!!!!!!!!    
+-> Selecione o usuário que você quer trocar a senha, após clicar em cima dele (vai ficar uma linha azul) clique em redefinir senha (botão de opção um pouco pra baixo na tela que foi aberta) 
+Caso não queira colocar uma senha nova, apenas deixe as duas linhas em branco e salve
+
+Finalizado ##########################################################################################################################################################################################################
+
+
+OBS: 
+Por segurança, refaça o procedimento até o numero 5-) para remover o CMD da sua tela de bloqueio 
+basta substiruir o codigo do 5 por:
+ren utilman.exe cmd.exe 
+ren  utilman_backup.exe utilman.exe
+
+
+
